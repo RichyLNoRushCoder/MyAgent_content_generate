@@ -1,0 +1,13 @@
+[project]
+name = "content-brain-agent"
+version = "0.1.0"
+description = "Content Brain Agent scaffold for prompt export and generation routing"
+requires-python = ">=3.10"
+dependencies = [
+  "langgraph>=1.1.2",
+  "langchain-core>=1.2.18",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

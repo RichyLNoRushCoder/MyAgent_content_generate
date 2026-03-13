@@ -1,0 +1,16 @@
+{
+  "project_name": "Content Brain Agent",
+  "workflow_framework": "langgraph",
+  "default_draft_path": "drafts/article_001.md",
+  "default_brand": "my_brand",
+  "default_output_format": "markdown",
+  "router_provider": "llm",
+  "router_model": "deepseek-chat",
+  "router_provider_name": "deepseek",
+  "selector_provider": "llm",
+  "selector_model": "deepseek-chat",
+  "selector_provider_name": "deepseek",
+  "enable_api_generation": true,
+  "max_context_chars": 12000,
+  "debug_reports": true
+}
